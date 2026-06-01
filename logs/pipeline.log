@@ -1,0 +1,349 @@
+2026-04-25 12:03:17,759  INFO      rnd.pipeline  ====================================================================
+2026-04-25 12:03:17,759  INFO      rnd.pipeline  PIPELINE START  file=/opt/rnd_pipeline/data/inbox/RND Data.xlsx  dry_run=False
+2026-04-25 12:03:17,759  INFO      rnd.pipeline  ====================================================================
+2026-04-25 12:03:19,695  INFO      rnd.pipeline  Detected: ['2001', '2002', '6030', '2018', '2019', '2020', '6004'] exp | ['2001-Mat', '2002-Mat', '6030-Mat', '2018-Mat', '2019-Mat', '2020-Mat', '6004-Mat'] mat
+2026-04-25 12:03:19,713  INFO      rnd.pipeline    Sheet '2001': 139 rows
+2026-04-25 12:03:19,716  INFO      rnd.pipeline  Hrs date trap: 2026-08-07 00:00:00 → 7.0–8.0h
+2026-04-25 12:03:19,717  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:03:19,717  INFO      rnd.pipeline  Hrs date trap: 2026-05-04 00:00:00 → 4.0–5.0h
+2026-04-25 12:03:19,717  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:03:19,718  INFO      rnd.pipeline  Hrs date trap: 2026-10-08 00:00:00 → 8.0–10.0h
+2026-04-25 12:03:19,718  INFO      rnd.pipeline  Cycle date trap: 2026-10-08 00:00:00 → 9.0h
+2026-04-25 12:03:19,719  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:03:19,719  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:03:19,719  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:03:19,719  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:03:19,719  INFO      rnd.pipeline  Hrs date trap: 2026-08-06 00:00:00 → 6.0–8.0h
+2026-04-25 12:03:19,719  INFO      rnd.pipeline  Hrs date trap: 2026-09-08 00:00:00 → 8.0–9.0h
+2026-04-25 12:03:19,720  INFO      rnd.pipeline  Hrs date trap: 2013-12-01 00:00:00 → 1.0–12.0h
+2026-04-25 12:03:19,721  INFO      rnd.pipeline  Hrs date trap: 2013-12-01 00:00:00 → 1.0–12.0h
+2026-04-25 12:03:19,721  INFO      rnd.pipeline  Hrs date trap: 2013-12-01 00:00:00 → 1.0–12.0h
+2026-04-25 12:03:19,721  INFO      rnd.pipeline  Hrs date trap: 2013-12-01 00:00:00 → 1.0–12.0h
+2026-04-25 12:03:19,734  INFO      rnd.pipeline    Sheet '2002': 76 rows
+2026-04-25 12:03:19,736  INFO      rnd.pipeline  Temp date trap: 2026-10-05 00:00:00 → 10.0–26.0°C
+2026-04-25 12:03:19,736  INFO      rnd.pipeline  Temp date trap: 2025-10-01 00:00:00 → 10.0–25.0°C
+2026-04-25 12:03:19,736  INFO      rnd.pipeline  Temp date trap: 2026-10-05 00:00:00 → 10.0–26.0°C
+2026-04-25 12:03:19,748  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,748  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,748  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,749  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,750  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,750  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:03:19,750  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,750  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,750  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,750  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,755  INFO      rnd.pipeline    Sheet '6030': 22 rows
+2026-04-25 12:03:19,773  INFO      rnd.pipeline    Sheet '2018': 133 rows
+2026-04-25 12:03:19,775  INFO      rnd.pipeline  Temp date trap: 2025-10-01 00:00:00 → 10.0–25.0°C
+2026-04-25 12:03:19,775  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,776  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:03:19,776  INFO      rnd.pipeline  Hrs date trap: 2026-08-05 00:00:00 → 5.0–8.0h
+2026-04-25 12:03:19,776  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,776  INFO      rnd.pipeline  Temp date trap: 2025-10-01 00:00:00 → 10.0–25.0°C
+2026-04-25 12:03:19,776  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,776  INFO      rnd.pipeline  Temp date trap: 1960-10-01 00:00:00 → 10.0–60.0°C
+2026-04-25 12:03:19,776  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:03:19,776  INFO      rnd.pipeline  Hrs date trap: 2026-05-04 00:00:00 → 4.0–5.0h
+2026-04-25 12:03:19,777  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,777  INFO      rnd.pipeline  Temp date trap: 2025-10-01 00:00:00 → 10.0–25.0°C
+2026-04-25 12:03:19,777  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,777  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:03:19,777  INFO      rnd.pipeline  Hrs date trap: 2026-05-04 00:00:00 → 4.0–5.0h
+2026-04-25 12:03:19,777  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,777  INFO      rnd.pipeline  Temp date trap: 2025-10-01 00:00:00 → 10.0–25.0°C
+2026-04-25 12:03:19,777  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,777  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:03:19,777  INFO      rnd.pipeline  Temp date trap: 1960-05-01 00:00:00 → 5.0–60.0°C
+2026-04-25 12:03:19,778  INFO      rnd.pipeline  Temp date trap: 2026-10-05 00:00:00 → 10.0–26.0°C
+2026-04-25 12:03:19,778  INFO      rnd.pipeline  Temp date trap: 2026-10-05 00:00:00 → 10.0–26.0°C
+2026-04-25 12:03:19,781  INFO      rnd.pipeline  Temp date trap: 1955-10-01 00:00:00 → 10.0–55.0°C
+2026-04-25 12:03:19,782  INFO      rnd.pipeline  Temp date trap: 1955-10-01 00:00:00 → 10.0–55.0°C
+2026-04-25 12:03:19,782  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,783  INFO      rnd.pipeline  Temp date trap: 1955-10-01 00:00:00 → 10.0–55.0°C
+2026-04-25 12:03:19,783  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,783  INFO      rnd.pipeline  Temp date trap: 1955-10-01 00:00:00 → 10.0–55.0°C
+2026-04-25 12:03:19,783  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,783  INFO      rnd.pipeline  Temp date trap: 1955-10-01 00:00:00 → 10.0–55.0°C
+2026-04-25 12:03:19,783  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,783  INFO      rnd.pipeline  Hrs date trap: 2026-08-06 00:00:00 → 6.0–8.0h
+2026-04-25 12:03:19,783  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,783  INFO      rnd.pipeline  Hrs date trap: 2026-12-10 00:00:00 → 10.0–12.0h
+2026-04-25 12:03:19,788  INFO      rnd.pipeline    Sheet '2019': 17 rows
+2026-04-25 12:03:19,789  INFO      rnd.pipeline  Temp date trap: 2015-12-01 00:00:00 → 12.0–15.0°C
+2026-04-25 12:03:19,790  INFO      rnd.pipeline  Temp date trap: 1950-10-01 00:00:00 → 10.0–50.0°C
+2026-04-25 12:03:19,790  INFO      rnd.pipeline  Hrs date trap: 2026-09-07 00:00:00 → 7.0–9.0h
+2026-04-25 12:03:19,790  INFO      rnd.pipeline  Hrs date trap: 2026-07-06 00:00:00 → 6.0–7.0h
+2026-04-25 12:03:19,790  INFO      rnd.pipeline  Temp date trap: 1938-10-01 00:00:00 → 10.0–38.0°C
+2026-04-25 12:03:19,790  INFO      rnd.pipeline  Hrs date trap: 2026-09-08 00:00:00 → 8.0–9.0h
+2026-04-25 12:03:19,790  INFO      rnd.pipeline  Temp date trap: 2015-05-01 00:00:00 → 5.0–15.0°C
+2026-04-25 12:03:19,790  INFO      rnd.pipeline  Hrs date trap: 2026-07-06 00:00:00 → 6.0–7.0h
+2026-04-25 12:03:19,798  INFO      rnd.pipeline    Sheet '2020': 55 rows
+2026-04-25 12:03:19,800  INFO      rnd.pipeline  Hrs date trap: 2026-05-04 00:00:00 → 4.0–5.0h
+2026-04-25 12:03:19,800  INFO      rnd.pipeline  Hrs date trap: 2026-05-04 00:00:00 → 4.0–5.0h
+2026-04-25 12:03:19,801  INFO      rnd.pipeline  Temp date trap: 1965-10-01 00:00:00 → 10.0–65.0°C
+2026-04-25 12:03:19,801  INFO      rnd.pipeline  Temp date trap: 2025-05-01 00:00:00 → 5.0–25.0°C
+2026-04-25 12:03:19,801  INFO      rnd.pipeline  Temp date trap: 1965-10-01 00:00:00 → 10.0–65.0°C
+2026-04-25 12:03:19,801  INFO      rnd.pipeline  Hrs date trap: 2026-12-10 00:00:00 → 10.0–12.0h
+2026-04-25 12:03:19,801  INFO      rnd.pipeline  Hrs date trap: 2015-12-01 00:00:00 → 1.0–12.0h
+2026-04-25 12:03:19,802  INFO      rnd.pipeline  Temp date trap: 1970-10-01 00:00:00 → 10.0–70.0°C
+2026-04-25 12:03:19,802  INFO      rnd.pipeline  Temp date trap: 1970-10-01 00:00:00 → 10.0–70.0°C
+2026-04-25 12:03:19,802  INFO      rnd.pipeline  Temp date trap: 1964-10-01 00:00:00 → 10.0–64.0°C
+2026-04-25 12:03:19,802  INFO      rnd.pipeline  Temp date trap: 1965-10-01 00:00:00 → 10.0–65.0°C
+2026-04-25 12:03:19,802  INFO      rnd.pipeline  Temp date trap: 1965-10-01 00:00:00 → 10.0–65.0°C
+2026-04-25 12:03:19,802  INFO      rnd.pipeline  Temp date trap: 1930-10-01 00:00:00 → 10.0–30.0°C
+2026-04-25 12:03:19,802  INFO      rnd.pipeline  Temp date trap: 1930-10-01 00:00:00 → 10.0–30.0°C
+2026-04-25 12:03:19,803  INFO      rnd.pipeline  Hrs date trap: 2026-05-04 00:00:00 → 4.0–5.0h
+2026-04-25 12:03:19,820  INFO      rnd.pipeline    Sheet '6004': 149 rows
+2026-04-25 12:03:19,822  INFO      rnd.pipeline  Temp date trap: 1945-10-01 00:00:00 → 10.0–45.0°C
+2026-04-25 12:03:19,822  INFO      rnd.pipeline  Temp date trap: 1945-05-01 00:00:00 → 5.0–45.0°C
+2026-04-25 12:03:19,822  INFO      rnd.pipeline  Temp date trap: 1973-02-01 00:00:00 → 2.0–73.0°C
+2026-04-25 12:03:19,822  INFO      rnd.pipeline  Temp date trap: 1973-10-01 00:00:00 → 10.0–73.0°C
+2026-04-25 12:03:19,823  INFO      rnd.pipeline  Temp date trap: 2015-05-01 00:00:00 → 5.0–15.0°C
+2026-04-25 12:03:19,823  INFO      rnd.pipeline  Temp date trap: 1973-10-01 00:00:00 → 10.0–73.0°C
+2026-04-25 12:03:19,823  INFO      rnd.pipeline  Temp date trap: 1973-10-01 00:00:00 → 10.0–73.0°C
+2026-04-25 12:03:19,823  INFO      rnd.pipeline  Temp date trap: 1958-05-01 00:00:00 → 5.0–58.0°C
+2026-04-25 12:03:19,823  INFO      rnd.pipeline  Temp date trap: 1973-05-01 00:00:00 → 5.0–73.0°C
+2026-04-25 12:03:19,824  INFO      rnd.pipeline  Temp date trap: 1956-05-01 00:00:00 → 5.0–56.0°C
+2026-04-25 12:03:19,824  INFO      rnd.pipeline  Temp date trap: 2015-10-01 00:00:00 → 10.0–15.0°C
+2026-04-25 12:03:19,824  INFO      rnd.pipeline  Temp date trap: 1975-10-01 00:00:00 → 10.0–75.0°C
+2026-04-25 12:03:19,825  INFO      rnd.pipeline  Temp date trap: 2025-10-01 00:00:00 → 10.0–25.0°C
+2026-04-25 12:03:19,826  INFO      rnd.pipeline  Temp date trap: 1972-10-01 00:00:00 → 10.0–72.0°C
+2026-04-25 12:03:19,826  INFO      rnd.pipeline  Temp date trap: 1945-05-01 00:00:00 → 5.0–45.0°C
+2026-04-25 12:03:19,827  INFO      rnd.pipeline  Temp date trap: 1940-05-01 00:00:00 → 5.0–40.0°C
+2026-04-25 12:03:19,827  INFO      rnd.pipeline  Temp date trap: 1940-05-01 00:00:00 → 5.0–40.0°C
+2026-04-25 12:03:19,827  INFO      rnd.pipeline  Temp date trap: 1956-05-01 00:00:00 → 5.0–56.0°C
+2026-04-25 12:03:19,827  INFO      rnd.pipeline  Temp date trap: 1956-05-01 00:00:00 → 5.0–56.0°C
+2026-04-25 12:03:19,827  INFO      rnd.pipeline  Temp date trap: 1940-05-01 00:00:00 → 5.0–40.0°C
+2026-04-25 12:03:19,828  INFO      rnd.pipeline  Temp date trap: 1955-05-01 00:00:00 → 5.0–55.0°C
+2026-04-25 12:03:19,828  INFO      rnd.pipeline  Temp date trap: 1955-05-01 00:00:00 → 5.0–55.0°C
+2026-04-25 12:03:19,828  INFO      rnd.pipeline  Temp date trap: 1955-05-01 00:00:00 → 5.0–55.0°C
+2026-04-25 12:03:19,828  INFO      rnd.pipeline  Temp date trap: 1955-05-01 00:00:00 → 5.0–55.0°C
+2026-04-25 12:03:19,829  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:03:19,829  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:03:19,830  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:03:19,830  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,830  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,830  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:03:19,830  INFO      rnd.pipeline  Hrs date trap: 2026-08-06 00:00:00 → 6.0–8.0h
+2026-04-25 12:03:19,831  INFO      rnd.pipeline  Temp date trap: 2015-10-01 00:00:00 → 10.0–15.0°C
+2026-04-25 12:03:19,831  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,831  INFO      rnd.pipeline  Temp date trap: 2015-10-01 00:00:00 → 10.0–15.0°C
+2026-04-25 12:03:19,831  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,831  INFO      rnd.pipeline  Temp date trap: 2015-10-01 00:00:00 → 10.0–15.0°C
+2026-04-25 12:03:19,831  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,831  INFO      rnd.pipeline  Temp date trap: 2015-10-01 00:00:00 → 10.0–15.0°C
+2026-04-25 12:03:19,831  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:03:19,832  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:03:19,992  INFO      rnd.pipeline    Clean=591 Quar=145 Mat=4356 Imp=78
+2026-04-25 12:03:19,992  INFO      rnd.pipeline    Embedding with mxbai-embed-large...
+2026-04-25 12:04:03,532  INFO      rnd.pipeline      Embedded 50/591 failed=0
+2026-04-25 12:04:50,369  INFO      rnd.pipeline      Embedded 100/591 failed=0
+2026-04-25 12:05:27,868  INFO      rnd.pipeline      Embedded 150/591 failed=0
+2026-04-25 12:06:04,703  INFO      rnd.pipeline      Embedded 200/591 failed=0
+2026-04-25 12:06:38,841  INFO      rnd.pipeline      Embedded 250/591 failed=0
+2026-04-25 12:07:13,483  INFO      rnd.pipeline      Embedded 300/591 failed=0
+2026-04-25 12:07:51,174  INFO      rnd.pipeline      Embedded 350/591 failed=0
+2026-04-25 12:08:31,042  INFO      rnd.pipeline      Embedded 400/591 failed=0
+2026-04-25 12:09:08,058  INFO      rnd.pipeline      Embedded 450/591 failed=0
+2026-04-25 12:09:45,987  INFO      rnd.pipeline      Embedded 500/591 failed=0
+2026-04-25 12:10:30,207  INFO      rnd.pipeline      Embedded 550/591 failed=0
+2026-04-25 12:11:07,072  INFO      rnd.pipeline    Embedding done. failed=0/591
+2026-04-25 12:11:07,614  INFO      rnd.pipeline    ✓ clean → /opt/rnd_pipeline/output/RND Data_20260425_121107_clean.json
+2026-04-25 12:11:07,618  INFO      rnd.pipeline    ✓ quarantine → /opt/rnd_pipeline/output/RND Data_20260425_121107_quarantine.json
+2026-04-25 12:11:07,634  INFO      rnd.pipeline    ✓ materials → /opt/rnd_pipeline/output/RND Data_20260425_121107_materials.json
+2026-04-25 12:11:07,635  INFO      rnd.pipeline    ✓ impurities → /opt/rnd_pipeline/output/RND Data_20260425_121107_impurities.json
+2026-04-25 12:18:03,508  INFO      rnd.pipeline  ====================================================================
+2026-04-25 12:18:03,508  INFO      rnd.pipeline  PIPELINE START  file=/opt/rnd_pipeline/data/inbox/RND Data.xlsx  dry_run=False
+2026-04-25 12:18:03,508  INFO      rnd.pipeline  ====================================================================
+2026-04-25 12:18:05,516  INFO      rnd.pipeline  Detected: ['2001', '2002', '6030', '2018', '2019', '2020', '6004'] exp | ['2001-Mat', '2002-Mat', '6030-Mat', '2018-Mat', '2019-Mat', '2020-Mat', '6004-Mat'] mat
+2026-04-25 12:18:05,537  INFO      rnd.pipeline    Sheet '2001': 139 rows
+2026-04-25 12:18:05,543  INFO      rnd.pipeline  Hrs date trap: 2026-08-07 00:00:00 → 7.0–8.0h
+2026-04-25 12:18:05,544  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:18:05,545  INFO      rnd.pipeline  Hrs date trap: 2026-05-04 00:00:00 → 4.0–5.0h
+2026-04-25 12:18:05,545  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:18:05,545  INFO      rnd.pipeline  Hrs date trap: 2026-10-08 00:00:00 → 8.0–10.0h
+2026-04-25 12:18:05,546  INFO      rnd.pipeline  Cycle date trap: 2026-10-08 00:00:00 → 9.0h
+2026-04-25 12:18:05,546  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:18:05,546  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:18:05,547  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:18:05,547  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:18:05,547  INFO      rnd.pipeline  Hrs date trap: 2026-08-06 00:00:00 → 6.0–8.0h
+2026-04-25 12:18:05,547  INFO      rnd.pipeline  Hrs date trap: 2026-09-08 00:00:00 → 8.0–9.0h
+2026-04-25 12:18:05,548  INFO      rnd.pipeline  Hrs date trap: 2013-12-01 00:00:00 → 1.0–12.0h
+2026-04-25 12:18:05,548  INFO      rnd.pipeline  Hrs date trap: 2013-12-01 00:00:00 → 1.0–12.0h
+2026-04-25 12:18:05,549  INFO      rnd.pipeline  Hrs date trap: 2013-12-01 00:00:00 → 1.0–12.0h
+2026-04-25 12:18:05,549  INFO      rnd.pipeline  Hrs date trap: 2013-12-01 00:00:00 → 1.0–12.0h
+2026-04-25 12:18:05,561  INFO      rnd.pipeline    Sheet '2002': 76 rows
+2026-04-25 12:18:05,563  INFO      rnd.pipeline  Temp date trap: 2026-10-05 00:00:00 → 10.0–26.0°C
+2026-04-25 12:18:05,563  INFO      rnd.pipeline  Temp date trap: 2025-10-01 00:00:00 → 10.0–25.0°C
+2026-04-25 12:18:05,563  INFO      rnd.pipeline  Temp date trap: 2026-10-05 00:00:00 → 10.0–26.0°C
+2026-04-25 12:18:05,565  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,565  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,565  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:18:05,566  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,566  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:18:05,566  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:18:05,566  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:18:05,566  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:18:05,566  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:18:05,566  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,566  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,566  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:18:05,566  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,566  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,567  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,567  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,567  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,567  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:18:05,567  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,567  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,567  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,567  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,572  INFO      rnd.pipeline    Sheet '6030': 22 rows
+2026-04-25 12:18:05,593  INFO      rnd.pipeline    Sheet '2018': 133 rows
+2026-04-25 12:18:05,595  INFO      rnd.pipeline  Temp date trap: 2025-10-01 00:00:00 → 10.0–25.0°C
+2026-04-25 12:18:05,595  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,596  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:18:05,596  INFO      rnd.pipeline  Hrs date trap: 2026-08-05 00:00:00 → 5.0–8.0h
+2026-04-25 12:18:05,596  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,596  INFO      rnd.pipeline  Temp date trap: 2025-10-01 00:00:00 → 10.0–25.0°C
+2026-04-25 12:18:05,596  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,596  INFO      rnd.pipeline  Temp date trap: 1960-10-01 00:00:00 → 10.0–60.0°C
+2026-04-25 12:18:05,596  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:18:05,596  INFO      rnd.pipeline  Hrs date trap: 2026-05-04 00:00:00 → 4.0–5.0h
+2026-04-25 12:18:05,596  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,597  INFO      rnd.pipeline  Temp date trap: 2025-10-01 00:00:00 → 10.0–25.0°C
+2026-04-25 12:18:05,597  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,597  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:18:05,597  INFO      rnd.pipeline  Hrs date trap: 2026-05-04 00:00:00 → 4.0–5.0h
+2026-04-25 12:18:05,607  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,607  INFO      rnd.pipeline  Temp date trap: 2025-10-01 00:00:00 → 10.0–25.0°C
+2026-04-25 12:18:05,607  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,607  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:18:05,607  INFO      rnd.pipeline  Temp date trap: 1960-05-01 00:00:00 → 5.0–60.0°C
+2026-04-25 12:18:05,608  INFO      rnd.pipeline  Temp date trap: 2026-10-05 00:00:00 → 10.0–26.0°C
+2026-04-25 12:18:05,608  INFO      rnd.pipeline  Temp date trap: 2026-10-05 00:00:00 → 10.0–26.0°C
+2026-04-25 12:18:05,611  INFO      rnd.pipeline  Temp date trap: 1955-10-01 00:00:00 → 10.0–55.0°C
+2026-04-25 12:18:05,611  INFO      rnd.pipeline  Temp date trap: 1955-10-01 00:00:00 → 10.0–55.0°C
+2026-04-25 12:18:05,612  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,612  INFO      rnd.pipeline  Temp date trap: 1955-10-01 00:00:00 → 10.0–55.0°C
+2026-04-25 12:18:05,612  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,612  INFO      rnd.pipeline  Temp date trap: 1955-10-01 00:00:00 → 10.0–55.0°C
+2026-04-25 12:18:05,612  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,612  INFO      rnd.pipeline  Temp date trap: 1955-10-01 00:00:00 → 10.0–55.0°C
+2026-04-25 12:18:05,612  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,612  INFO      rnd.pipeline  Hrs date trap: 2026-08-06 00:00:00 → 6.0–8.0h
+2026-04-25 12:18:05,613  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,613  INFO      rnd.pipeline  Hrs date trap: 2026-12-10 00:00:00 → 10.0–12.0h
+2026-04-25 12:18:05,617  INFO      rnd.pipeline    Sheet '2019': 17 rows
+2026-04-25 12:18:05,618  INFO      rnd.pipeline  Temp date trap: 2015-12-01 00:00:00 → 12.0–15.0°C
+2026-04-25 12:18:05,618  INFO      rnd.pipeline  Temp date trap: 1950-10-01 00:00:00 → 10.0–50.0°C
+2026-04-25 12:18:05,618  INFO      rnd.pipeline  Hrs date trap: 2026-09-07 00:00:00 → 7.0–9.0h
+2026-04-25 12:18:05,618  INFO      rnd.pipeline  Hrs date trap: 2026-07-06 00:00:00 → 6.0–7.0h
+2026-04-25 12:18:05,619  INFO      rnd.pipeline  Temp date trap: 1938-10-01 00:00:00 → 10.0–38.0°C
+2026-04-25 12:18:05,619  INFO      rnd.pipeline  Hrs date trap: 2026-09-08 00:00:00 → 8.0–9.0h
+2026-04-25 12:18:05,619  INFO      rnd.pipeline  Temp date trap: 2015-05-01 00:00:00 → 5.0–15.0°C
+2026-04-25 12:18:05,619  INFO      rnd.pipeline  Hrs date trap: 2026-07-06 00:00:00 → 6.0–7.0h
+2026-04-25 12:18:05,627  INFO      rnd.pipeline    Sheet '2020': 55 rows
+2026-04-25 12:18:05,629  INFO      rnd.pipeline  Hrs date trap: 2026-05-04 00:00:00 → 4.0–5.0h
+2026-04-25 12:18:05,629  INFO      rnd.pipeline  Hrs date trap: 2026-05-04 00:00:00 → 4.0–5.0h
+2026-04-25 12:18:05,630  INFO      rnd.pipeline  Temp date trap: 1965-10-01 00:00:00 → 10.0–65.0°C
+2026-04-25 12:18:05,631  INFO      rnd.pipeline  Temp date trap: 2025-05-01 00:00:00 → 5.0–25.0°C
+2026-04-25 12:18:05,631  INFO      rnd.pipeline  Temp date trap: 1965-10-01 00:00:00 → 10.0–65.0°C
+2026-04-25 12:18:05,631  INFO      rnd.pipeline  Hrs date trap: 2026-12-10 00:00:00 → 10.0–12.0h
+2026-04-25 12:18:05,631  INFO      rnd.pipeline  Hrs date trap: 2015-12-01 00:00:00 → 1.0–12.0h
+2026-04-25 12:18:05,631  INFO      rnd.pipeline  Temp date trap: 1970-10-01 00:00:00 → 10.0–70.0°C
+2026-04-25 12:18:05,631  INFO      rnd.pipeline  Temp date trap: 1970-10-01 00:00:00 → 10.0–70.0°C
+2026-04-25 12:18:05,631  INFO      rnd.pipeline  Temp date trap: 1964-10-01 00:00:00 → 10.0–64.0°C
+2026-04-25 12:18:05,632  INFO      rnd.pipeline  Temp date trap: 1965-10-01 00:00:00 → 10.0–65.0°C
+2026-04-25 12:18:05,632  INFO      rnd.pipeline  Temp date trap: 1965-10-01 00:00:00 → 10.0–65.0°C
+2026-04-25 12:18:05,632  INFO      rnd.pipeline  Temp date trap: 1930-10-01 00:00:00 → 10.0–30.0°C
+2026-04-25 12:18:05,632  INFO      rnd.pipeline  Temp date trap: 1930-10-01 00:00:00 → 10.0–30.0°C
+2026-04-25 12:18:05,632  INFO      rnd.pipeline  Hrs date trap: 2026-05-04 00:00:00 → 4.0–5.0h
+2026-04-25 12:18:05,651  INFO      rnd.pipeline    Sheet '6004': 149 rows
+2026-04-25 12:18:05,654  INFO      rnd.pipeline  Temp date trap: 1945-10-01 00:00:00 → 10.0–45.0°C
+2026-04-25 12:18:05,654  INFO      rnd.pipeline  Temp date trap: 1945-05-01 00:00:00 → 5.0–45.0°C
+2026-04-25 12:18:05,654  INFO      rnd.pipeline  Temp date trap: 1973-02-01 00:00:00 → 2.0–73.0°C
+2026-04-25 12:18:05,654  INFO      rnd.pipeline  Temp date trap: 1973-10-01 00:00:00 → 10.0–73.0°C
+2026-04-25 12:18:05,655  INFO      rnd.pipeline  Temp date trap: 2015-05-01 00:00:00 → 5.0–15.0°C
+2026-04-25 12:18:05,655  INFO      rnd.pipeline  Temp date trap: 1973-10-01 00:00:00 → 10.0–73.0°C
+2026-04-25 12:18:05,655  INFO      rnd.pipeline  Temp date trap: 1973-10-01 00:00:00 → 10.0–73.0°C
+2026-04-25 12:18:05,655  INFO      rnd.pipeline  Temp date trap: 1958-05-01 00:00:00 → 5.0–58.0°C
+2026-04-25 12:18:05,655  INFO      rnd.pipeline  Temp date trap: 1973-05-01 00:00:00 → 5.0–73.0°C
+2026-04-25 12:18:05,656  INFO      rnd.pipeline  Temp date trap: 1956-05-01 00:00:00 → 5.0–56.0°C
+2026-04-25 12:18:05,656  INFO      rnd.pipeline  Temp date trap: 2015-10-01 00:00:00 → 10.0–15.0°C
+2026-04-25 12:18:05,656  INFO      rnd.pipeline  Temp date trap: 1975-10-01 00:00:00 → 10.0–75.0°C
+2026-04-25 12:18:05,657  INFO      rnd.pipeline  Temp date trap: 2025-10-01 00:00:00 → 10.0–25.0°C
+2026-04-25 12:18:05,658  INFO      rnd.pipeline  Temp date trap: 1972-10-01 00:00:00 → 10.0–72.0°C
+2026-04-25 12:18:05,658  INFO      rnd.pipeline  Temp date trap: 1945-05-01 00:00:00 → 5.0–45.0°C
+2026-04-25 12:18:05,659  INFO      rnd.pipeline  Temp date trap: 1940-05-01 00:00:00 → 5.0–40.0°C
+2026-04-25 12:18:05,659  INFO      rnd.pipeline  Temp date trap: 1940-05-01 00:00:00 → 5.0–40.0°C
+2026-04-25 12:18:05,659  INFO      rnd.pipeline  Temp date trap: 1956-05-01 00:00:00 → 5.0–56.0°C
+2026-04-25 12:18:05,659  INFO      rnd.pipeline  Temp date trap: 1956-05-01 00:00:00 → 5.0–56.0°C
+2026-04-25 12:18:05,659  INFO      rnd.pipeline  Temp date trap: 1940-05-01 00:00:00 → 5.0–40.0°C
+2026-04-25 12:18:05,660  INFO      rnd.pipeline  Temp date trap: 1955-05-01 00:00:00 → 5.0–55.0°C
+2026-04-25 12:18:05,660  INFO      rnd.pipeline  Temp date trap: 1955-05-01 00:00:00 → 5.0–55.0°C
+2026-04-25 12:18:05,660  INFO      rnd.pipeline  Temp date trap: 1955-05-01 00:00:00 → 5.0–55.0°C
+2026-04-25 12:18:05,660  INFO      rnd.pipeline  Temp date trap: 1955-05-01 00:00:00 → 5.0–55.0°C
+2026-04-25 12:18:05,661  INFO      rnd.pipeline  Hrs date trap: 2026-06-05 00:00:00 → 5.0–6.0h
+2026-04-25 12:18:05,661  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:18:05,662  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:18:05,662  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,662  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,662  INFO      rnd.pipeline  Hrs date trap: 2026-03-02 00:00:00 → 2.0–3.0h
+2026-04-25 12:18:05,662  INFO      rnd.pipeline  Hrs date trap: 2026-08-06 00:00:00 → 6.0–8.0h
+2026-04-25 12:18:05,663  INFO      rnd.pipeline  Temp date trap: 2015-10-01 00:00:00 → 10.0–15.0°C
+2026-04-25 12:18:05,663  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,663  INFO      rnd.pipeline  Temp date trap: 2015-10-01 00:00:00 → 10.0–15.0°C
+2026-04-25 12:18:05,663  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,663  INFO      rnd.pipeline  Temp date trap: 2015-10-01 00:00:00 → 10.0–15.0°C
+2026-04-25 12:18:05,663  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,663  INFO      rnd.pipeline  Temp date trap: 2015-10-01 00:00:00 → 10.0–15.0°C
+2026-04-25 12:18:05,663  INFO      rnd.pipeline  Hrs date trap: 2026-04-03 00:00:00 → 3.0–4.0h
+2026-04-25 12:18:05,664  INFO      rnd.pipeline  Hrs date trap: 2026-02-01 00:00:00 → 1.0–2.0h
+2026-04-25 12:18:05,828  INFO      rnd.pipeline    Clean=591 Quar=145 Mat=4356 Imp=78
+2026-04-25 12:18:05,828  INFO      rnd.pipeline    Embedding with mxbai-embed-large...
+2026-04-25 12:18:50,800  INFO      rnd.pipeline      Embedded 50/591 failed=0
+2026-04-25 12:19:38,735  INFO      rnd.pipeline      Embedded 100/591 failed=0
+2026-04-25 12:20:16,243  INFO      rnd.pipeline      Embedded 150/591 failed=0
+2026-04-25 12:20:52,815  INFO      rnd.pipeline      Embedded 200/591 failed=0
+2026-04-25 12:21:27,586  INFO      rnd.pipeline      Embedded 250/591 failed=0
+2026-04-25 12:22:02,309  INFO      rnd.pipeline      Embedded 300/591 failed=0
+2026-04-25 12:22:40,136  INFO      rnd.pipeline      Embedded 350/591 failed=0
+2026-04-25 12:23:21,427  INFO      rnd.pipeline      Embedded 400/591 failed=0
+2026-04-25 12:23:58,670  INFO      rnd.pipeline      Embedded 450/591 failed=0
+2026-04-25 12:24:36,856  INFO      rnd.pipeline      Embedded 500/591 failed=0
+2026-04-25 12:25:19,589  INFO      rnd.pipeline      Embedded 550/591 failed=0
+2026-04-25 12:25:56,095  INFO      rnd.pipeline    Embedding done. failed=0/591
+2026-04-25 12:25:56,623  INFO      rnd.pipeline    ✓ clean → /opt/rnd_pipeline/output/RND Data_20260425_122556_clean.json
+2026-04-25 12:25:56,627  INFO      rnd.pipeline    ✓ quarantine → /opt/rnd_pipeline/output/RND Data_20260425_122556_quarantine.json
+2026-04-25 12:25:56,641  INFO      rnd.pipeline    ✓ materials → /opt/rnd_pipeline/output/RND Data_20260425_122556_materials.json
+2026-04-25 12:25:56,642  INFO      rnd.pipeline    ✓ impurities → /opt/rnd_pipeline/output/RND Data_20260425_122556_impurities.json
+2026-04-25 12:44:06,962  INFO      rnd.pipeline    ✓ Database insert complete.
+2026-04-25 12:44:06,964  INFO      rnd.pipeline  PIPELINE COMPLETE | 591 experiments | 78 impurities
+2026-04-28 10:03:28,440  INFO      rnd.pipeline  ====================================================================
+2026-04-28 10:03:28,444  INFO      rnd.pipeline  PIPELINE START  file=/opt/rnd_pipeline/data/inbox/Cleaned_RND_Schema_Data_Corrected.xlsx  dry_run=False
+2026-04-28 10:03:28,444  INFO      rnd.pipeline  ====================================================================
+2026-04-28 10:03:30,484  INFO      rnd.pipeline  Detected: [] exp | [] mat
+2026-04-28 10:03:30,484  INFO      rnd.pipeline    Clean=0 Quar=0 Mat=0 Imp=0
+2026-04-28 10:03:30,484  INFO      rnd.pipeline    Embedding with mxbai-embed-large...
+2026-04-28 10:03:30,484  INFO      rnd.pipeline    Embedding done. failed=0/0
+2026-04-28 10:03:30,487  INFO      rnd.pipeline    ✓ clean → /opt/rnd_pipeline/output/Cleaned_RND_Schema_Data_Corrected_20260428_100330_clean.json
+2026-04-28 10:03:30,487  INFO      rnd.pipeline    ✓ quarantine → /opt/rnd_pipeline/output/Cleaned_RND_Schema_Data_Corrected_20260428_100330_quarantine.json
+2026-04-28 10:03:30,487  INFO      rnd.pipeline    ✓ materials → /opt/rnd_pipeline/output/Cleaned_RND_Schema_Data_Corrected_20260428_100330_materials.json
+2026-04-28 10:03:30,487  INFO      rnd.pipeline    ✓ impurities → /opt/rnd_pipeline/output/Cleaned_RND_Schema_Data_Corrected_20260428_100330_impurities.json
+2026-04-28 10:03:33,207  INFO      rnd.pipeline    ✓ Database insert complete.
+2026-04-28 10:03:33,207  INFO      rnd.pipeline  PIPELINE COMPLETE | 0 experiments | 0 impurities

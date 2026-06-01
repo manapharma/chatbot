@@ -1,0 +1,238 @@
+[
+  {
+    "id": 1,
+    "status": "PASS",
+    "intent": "QUANTITATIVE",
+    "rows": 10,
+    "elapsed": 26.64,
+    "answer": "The completed reactions with a yield above 80% are:\n\n1. [MP-1032/D02/001] with a yield of 330.9%\n2. [MP-1032/D02/004] wi"
+  },
+  {
+    "id": 2,
+    "status": "PASS",
+    "intent": "QUANTITATIVE",
+    "rows": 10,
+    "elapsed": 18.4,
+    "answer": "Here are the experiments where the purity is above 98%:\n\n1. [MP-2001/E01/039] with a purity of 99.39%\n2. [MP-2001/E01/04"
+  },
+  {
+    "id": 3,
+    "status": "PASS",
+    "intent": "QUANTITATIVE",
+    "rows": 10,
+    "elapsed": 28.08,
+    "answer": "The experiments with temperature below 10 degrees Celsius are:\n\n1. [MP-1047/I01/022] with a yield of 118.8% and temperat"
+  },
+  {
+    "id": 4,
+    "status": "PASS",
+    "intent": "QUANTITATIVE",
+    "rows": 4,
+    "elapsed": 13.38,
+    "answer": "The discarded reactions with LOD above 20% are:\n\n1. [MP-1047/C01/003] with a LOD of 40.0% and a yield of 2.8%\n2. [MP-104"
+  },
+  {
+    "id": 5,
+    "status": "PASS",
+    "intent": "QUANTITATIVE",
+    "rows": 10,
+    "elapsed": 10.76,
+    "answer": "Reactions with actual yield above 1 gram:\n1. [MP-1032/D02/001] with a yield of 330.9% (3.3091 g)\n2. [MP-1047/I02/009] wi"
+  },
+  {
+    "id": 6,
+    "status": "FAIL",
+    "intent": "SEMANTIC",
+    "rows": 10,
+    "elapsed": 32.7,
+    "answer": "Here are experiments where the focus is on controlling dimer impurities:\n\n1. [MP-1047/A54/B02/002] with a yield of 57.6%"
+  },
+  {
+    "id": 7,
+    "status": "PASS",
+    "intent": "SEMANTIC",
+    "rows": 10,
+    "elapsed": 33.41,
+    "answer": "The experiments that show reactions similar to nucleophilic substitution on stage E01 are:\n\n1. [MP-1047/A54/B02/002] wit"
+  },
+  {
+    "id": 8,
+    "status": "PASS",
+    "intent": "SEMANTIC",
+    "rows": 10,
+    "elapsed": 26.11,
+    "answer": "The experiments where the purity is above 98% are:\n\n1. [MP-2001/E01/039] with a purity of 99.39%\n2. [MP-2001/E01/040] wi"
+  },
+  {
+    "id": 9,
+    "status": "PASS",
+    "intent": "SEMANTIC",
+    "rows": 10,
+    "elapsed": 14.59,
+    "answer": "The experiments where the free base precipitated as a solid are:\n\n1. [MP-1047/A54/B02/001] with a yield of 28.8%\n2. [MP-"
+  },
+  {
+    "id": 10,
+    "status": "FAIL",
+    "intent": "SEMANTIC",
+    "rows": 0,
+    "elapsed": 29.61,
+    "answer": "The experiments where color change was observed are not found in the provided data.\nThe discarded reactions with LOD abo"
+  },
+  {
+    "id": 11,
+    "status": "FAIL",
+    "intent": "HYBRID",
+    "rows": 10,
+    "elapsed": 24.47,
+    "answer": "The experiments with a yield above 60% for Mannich reactions are:\n\n1. [MP-2001/E01/039] with a yield of 90.4%\n2. [MP-200"
+  },
+  {
+    "id": 12,
+    "status": "FAIL",
+    "intent": "HYBRID",
+    "rows": 0,
+    "elapsed": 12.32,
+    "answer": "No experiments were found where the nucleophilic substitution reactions were conducted below 30 degrees with purity abov"
+  },
+  {
+    "id": 13,
+    "status": "FAIL",
+    "intent": "HYBRID",
+    "rows": 0,
+    "elapsed": 11.02,
+    "answer": "There are no experiments found in the provided data that match your criteria of Friedel-Crafts reactions with a yield ab"
+  },
+  {
+    "id": 14,
+    "status": "FAIL",
+    "intent": "HYBRID",
+    "rows": 0,
+    "elapsed": 8.56,
+    "answer": "There are no experiments found in the provided data matching your criteria of failed reactions where temperature exceede"
+  },
+  {
+    "id": 15,
+    "status": "FAIL",
+    "intent": "HYBRID",
+    "rows": 0,
+    "elapsed": 12.22,
+    "answer": "The experiments where the free base precipitated as a solid and have an actual yield above 0.5 are:\n\n1. [MP-1047/A54/B02"
+  },
+  {
+    "id": 16,
+    "status": "PASS",
+    "intent": "IMPURITY",
+    "rows": 4,
+    "elapsed": 11.82,
+    "answer": "The experiments with dimer impurity above 0.3% are:\n1. [MP-2001/E01/020] with a yield of 37.0% and dimer impurity of 0.3"
+  },
+  {
+    "id": 17,
+    "status": "PASS",
+    "intent": "IMPURITY",
+    "rows": 10,
+    "elapsed": 18.09,
+    "answer": "The experiments with unknown impurity peaks above 1% are:\n\n1. [MP-1032/C01/011] with an impurity of 1.43% (RTG A04)\n2. ["
+  },
+  {
+    "id": 18,
+    "status": "PASS",
+    "intent": "IMPURITY",
+    "rows": 10,
+    "elapsed": 23.16,
+    "answer": "The known impurities in project MP-6004 are:\n1. RTG A04 with a percentage of 1.43% (from experiment [MP-1032/C01/011])\n2"
+  },
+  {
+    "id": 19,
+    "status": "PASS",
+    "intent": "IMPURITY",
+    "rows": 10,
+    "elapsed": 21.38,
+    "answer": "There are several experiments in project MP-6004 that have detected impurities, including RTG A04, SMUI 1, and unknown i"
+  },
+  {
+    "id": 20,
+    "status": "PASS",
+    "intent": "IMPURITY",
+    "rows": 1,
+    "elapsed": 13.08,
+    "answer": "The stage with the most known impurity occurrences in project MP-6004 is the C01 stage, as it has two experiments with R"
+  },
+  {
+    "id": 21,
+    "status": "FAIL",
+    "intent": "ANALYTICAL",
+    "rows": 1,
+    "elapsed": 7.18,
+    "answer": "The average yield for stage E01 is 57.14%."
+  },
+  {
+    "id": 22,
+    "status": "PASS",
+    "intent": "ANALYTICAL",
+    "rows": 20,
+    "elapsed": 12.11,
+    "answer": "Based on the provided experiments, the reaction type with the best average purity is the aggregation reaction, with an a"
+  },
+  {
+    "id": 23,
+    "status": "PASS",
+    "intent": "ANALYTICAL",
+    "rows": 20,
+    "elapsed": 15.45,
+    "answer": "The average yield across all projects ranges from 55.35% (MP-2002/I02) to 100.00% (MP-2002/I02 with a single experiment)"
+  },
+  {
+    "id": 24,
+    "status": "PASS",
+    "intent": "ANALYTICAL",
+    "rows": 8,
+    "elapsed": 9.24,
+    "answer": "The highest achieved yield in project MP-2001 is 120.48%, which was observed in experiment MP-2001/E02."
+  },
+  {
+    "id": 25,
+    "status": "PASS",
+    "intent": "ANALYTICAL",
+    "rows": 20,
+    "elapsed": 10.28,
+    "answer": "The average cycle time for completed reactions can be calculated by dividing the total number of experiments by the numb"
+  },
+  {
+    "id": 26,
+    "status": "PASS",
+    "intent": "META",
+    "rows": 1,
+    "elapsed": 6.36,
+    "answer": "There are 139 experiments in project MP-2001."
+  },
+  {
+    "id": 27,
+    "status": "PASS",
+    "intent": "META",
+    "rows": 24,
+    "elapsed": 7.51,
+    "answer": "Srinivas ran the most experiments, with a total of 146 experiments allocated to them."
+  },
+  {
+    "id": 28,
+    "status": "HTTP_ERROR",
+    "code": 500,
+    "elapsed": 3.078171968460083
+  },
+  {
+    "id": 29,
+    "status": "FAIL",
+    "intent": "META",
+    "rows": 7,
+    "elapsed": 10.72,
+    "answer": "The unique reaction types in the database, along with the number of experiments for each, are as follows:\n  - MP-6004: 1"
+  },
+  {
+    "id": 30,
+    "status": "HTTP_ERROR",
+    "code": 500,
+    "elapsed": 3.073955774307251
+  }
+]

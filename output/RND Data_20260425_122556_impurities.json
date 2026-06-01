@@ -1,0 +1,704 @@
+[
+  {
+    "experiment_id": "MP-1047/B02/009",
+    "imp_type": "known",
+    "name": "mma hcl",
+    "rrt": 11.179,
+    "rt": 1.75,
+    "value_pct": 19.9,
+    "raw_value": "19.90"
+  },
+  {
+    "experiment_id": "MP-1047/B03/013",
+    "imp_type": "known",
+    "name": "stage 2",
+    "rrt": 6.571,
+    "rt": 1.06,
+    "value_pct": 73.69,
+    "raw_value": "73.69"
+  },
+  {
+    "experiment_id": "MP-2001/E01/014",
+    "imp_type": "known",
+    "name": "2-Acetyl thiophene",
+    "rrt": 2.17,
+    "rt": 12.602,
+    "value_pct": 0.34,
+    "raw_value": "0.34%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/014",
+    "imp_type": "unknown",
+    "name": "unknown imp.",
+    "rrt": 1.539,
+    "rt": 8.938,
+    "value_pct": 0.16,
+    "raw_value": "0.16%"
+  },
+  {
+    "experiment_id": "MP/2001/E01/015",
+    "imp_type": "known",
+    "name": "Dimer",
+    "rrt": 1.277,
+    "rt": 7.406,
+    "value_pct": 0.03,
+    "raw_value": "0.03%"
+  },
+  {
+    "experiment_id": "MP/2001/E01/015",
+    "imp_type": "unknown",
+    "name": "unknown imp",
+    "rrt": 1.529,
+    "rt": 8.866,
+    "value_pct": 1.79,
+    "raw_value": "1.79%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/017",
+    "imp_type": "known",
+    "name": "dimer",
+    "rrt": 1.276,
+    "rt": 7.338,
+    "value_pct": 0.06,
+    "raw_value": "0.06%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/017",
+    "imp_type": "known",
+    "name": "Acetyl thiophene",
+    "rrt": 2.135,
+    "rt": 12.277,
+    "value_pct": 0.39,
+    "raw_value": "0.39%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/017",
+    "imp_type": "unknown",
+    "name": "unknown",
+    "rrt": 1.512,
+    "rt": 8.692,
+    "value_pct": 2.67,
+    "raw_value": "2.67%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/019",
+    "imp_type": "known",
+    "name": "Dimer",
+    "rrt": 1.27,
+    "rt": 7.388,
+    "value_pct": 0.02,
+    "raw_value": "0.02%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/019",
+    "imp_type": "known",
+    "name": "Acetyl thiophene",
+    "rrt": 2.139,
+    "rt": 12.445,
+    "value_pct": 0.26,
+    "raw_value": "0.26%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/019",
+    "imp_type": "unknown",
+    "name": "unknown imp.",
+    "rrt": 1.524,
+    "rt": 8.866,
+    "value_pct": 0.46,
+    "raw_value": "0.46%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/020",
+    "imp_type": "known",
+    "name": "Dimer",
+    "rrt": 1.276,
+    "rt": 7.389,
+    "value_pct": 0.31,
+    "raw_value": "0.31%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/020",
+    "imp_type": "known",
+    "name": "Acetyl thiophene",
+    "rrt": 2.157,
+    "rt": 12.483,
+    "value_pct": 0.03,
+    "raw_value": "0.03%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/020",
+    "imp_type": "unknown",
+    "name": "unknown",
+    "rrt": 1.512,
+    "rt": 8.75,
+    "value_pct": 8.45,
+    "raw_value": "8.45%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/024",
+    "imp_type": "known",
+    "name": "2-Acetyl thiophene",
+    "rrt": 2.151,
+    "rt": 13.093,
+    "value_pct": 0.56,
+    "raw_value": "0.56%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/024",
+    "imp_type": "unknown",
+    "name": "unknown",
+    "rrt": 1.249,
+    "rt": 7.603,
+    "value_pct": 0.99,
+    "raw_value": "0.99%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/024",
+    "imp_type": "unknown",
+    "name": "Unknown",
+    "rrt": 2.33,
+    "rt": 14.186,
+    "value_pct": 0.66,
+    "raw_value": "0.66%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/025",
+    "imp_type": "known",
+    "name": "Daimer",
+    "rrt": 1.27,
+    "rt": 7.56,
+    "value_pct": 0.02,
+    "raw_value": "0.02"
+  },
+  {
+    "experiment_id": "MP-2001/E01/027",
+    "imp_type": "unknown",
+    "name": "Single max unknown",
+    "rrt": 1.485,
+    "rt": 8.505,
+    "value_pct": 0.79,
+    "raw_value": "0.79%"
+  },
+  {
+    "experiment_id": "MP-2001/E01/027",
+    "imp_type": "unknown",
+    "name": "Unknown",
+    "rrt": 2.114,
+    "rt": 12.11,
+    "value_pct": 0.35,
+    "raw_value": "0.35%"
+  },
+  {
+    "experiment_id": "MP-2001/E02/013",
+    "imp_type": "known",
+    "name": "E01",
+    "rrt": 1.053,
+    "rt": 5.959,
+    "value_pct": 0.26,
+    "raw_value": "0.26"
+  },
+  {
+    "experiment_id": "MP-2018/A02/025",
+    "imp_type": "known",
+    "name": "Benzyl alcohol",
+    "rrt": 0.604,
+    "rt": 6.902,
+    "value_pct": 1.0,
+    "raw_value": "1.0%"
+  },
+  {
+    "experiment_id": "MP-2018/A02/026",
+    "imp_type": "unknown",
+    "name": "unknown",
+    "rrt": 0.608,
+    "rt": 6.87,
+    "value_pct": 7.34,
+    "raw_value": "7.34%"
+  },
+  {
+    "experiment_id": "MP-2018/A02/027",
+    "imp_type": "unknown",
+    "name": "unknown",
+    "rrt": 0.608,
+    "rt": 6.857,
+    "value_pct": 5.88,
+    "raw_value": "5.88%"
+  },
+  {
+    "experiment_id": "MP-2018/A03/030",
+    "imp_type": "known",
+    "name": "A02",
+    "rrt": 1.976,
+    "rt": 11.268,
+    "value_pct": 1.36,
+    "raw_value": "1.36%"
+  },
+  {
+    "experiment_id": "MP-2018/A03/031",
+    "imp_type": "known",
+    "name": "A02",
+    "rrt": 1.981,
+    "rt": 11.367,
+    "value_pct": 1.07,
+    "raw_value": "1.07%"
+  },
+  {
+    "experiment_id": "MP-2018/A03/032",
+    "imp_type": "known",
+    "name": "A02",
+    "rrt": 1.982,
+    "rt": 11.369,
+    "value_pct": 1.11,
+    "raw_value": "1.11%"
+  },
+  {
+    "experiment_id": "MP-2018/A03/033",
+    "imp_type": "known",
+    "name": "A02",
+    "rrt": 1.986,
+    "rt": 11.367,
+    "value_pct": 1.12,
+    "raw_value": "1.12%"
+  },
+  {
+    "experiment_id": "MP-1032/C03/008",
+    "imp_type": "known",
+    "name": "SMUI 1-2.410-0.467-1.10 SMUI 2",
+    "rrt": 6.655,
+    "rt": 1.29,
+    "value_pct": 0.11,
+    "raw_value": "0.11"
+  },
+  {
+    "experiment_id": "MP-1032/C01/011",
+    "imp_type": "known",
+    "name": "RTG A04",
+    "rrt": 10.02,
+    "rt": 0.617,
+    "value_pct": 1.43,
+    "raw_value": "1.43"
+  },
+  {
+    "experiment_id": "MP-1032/C01/012",
+    "imp_type": "known",
+    "name": "RTG A04",
+    "rrt": 9.999,
+    "rt": 0.616,
+    "value_pct": 1.27,
+    "raw_value": "1.27"
+  },
+  {
+    "experiment_id": "MP-1032/C01/013",
+    "imp_type": "known",
+    "name": "RTG A04-9.97-52.47-0.616 Un known",
+    "rrt": 14.81,
+    "rt": 1.31,
+    "value_pct": 0.915,
+    "raw_value": "0.915"
+  },
+  {
+    "experiment_id": "MP-1032/C01/014",
+    "imp_type": "known",
+    "name": "RTG A04",
+    "rrt": 9.966,
+    "rt": 0.615,
+    "value_pct": 0.28,
+    "raw_value": "0.28"
+  },
+  {
+    "experiment_id": "MP-1032/C01/015",
+    "imp_type": "known",
+    "name": "RTGA04-11.11-0.560-0.19 UnK",
+    "rrt": 17.47,
+    "rt": 1.29,
+    "value_pct": 0.88,
+    "raw_value": "0.88"
+  },
+  {
+    "experiment_id": "MP-1032/C03/009",
+    "imp_type": "known",
+    "name": "SMUI 1",
+    "rrt": 4.617,
+    "rt": 0.925,
+    "value_pct": 0.04,
+    "raw_value": "0.04"
+  },
+  {
+    "experiment_id": "MP-1032/C03/010",
+    "imp_type": "known",
+    "name": "SMUI 1-4.614-0.924-0.05 SMUI 2-6.067-1.215-0.04 SMUI 3",
+    "rrt": 9.84,
+    "rt": 1.972,
+    "value_pct": 0.03,
+    "raw_value": "0.03"
+  },
+  {
+    "experiment_id": "MP-1032/C03/010",
+    "imp_type": "unknown",
+    "name": "SMUI 1-4.614-0.924-0.05 SMUI 2-6.067-1.215-0.04 SMUI 3",
+    "rrt": 9.84,
+    "rt": 1.972,
+    "value_pct": 0.03,
+    "raw_value": "0.03"
+  },
+  {
+    "experiment_id": "MP-6004/C04/016",
+    "imp_type": "known",
+    "name": "unknown",
+    "rrt": 0.174,
+    "rt": 1.658,
+    "value_pct": 0.13,
+    "raw_value": "0.13%"
+  },
+  {
+    "experiment_id": "MP-6004/C04/017",
+    "imp_type": "known",
+    "name": "unknown",
+    "rrt": 1.677,
+    "rt": 15.98,
+    "value_pct": 0.12,
+    "raw_value": "0.12%"
+  },
+  {
+    "experiment_id": "MP-6004/C01/017",
+    "imp_type": "unknown",
+    "name": "SINGLE MAX.",
+    "rrt": 0.887,
+    "rt": 17.123,
+    "value_pct": 0.97,
+    "raw_value": "0.97%"
+  },
+  {
+    "experiment_id": "MP-6004/C01/017",
+    "imp_type": "unknown",
+    "name": "UNKNOWN",
+    "rrt": 0.558,
+    "rt": 10.769,
+    "value_pct": 0.53,
+    "raw_value": "0.53%"
+  },
+  {
+    "experiment_id": "MP-6004/C02/014",
+    "imp_type": "known",
+    "name": "C01",
+    "rrt": 0.945,
+    "rt": 19.301,
+    "value_pct": 0.39,
+    "raw_value": "0.39%"
+  },
+  {
+    "experiment_id": "MP-6004/C02/014",
+    "imp_type": "unknown",
+    "name": "UNKNOWN",
+    "rrt": 0.871,
+    "rt": 17.799,
+    "value_pct": 0.18,
+    "raw_value": "0.18%"
+  },
+  {
+    "experiment_id": "MP-6004/C03/015",
+    "imp_type": "known",
+    "name": "C02",
+    "rrt": 4.204,
+    "rt": 20.404,
+    "value_pct": 0.12,
+    "raw_value": "0.12%"
+  },
+  {
+    "experiment_id": "MP-6004/C03/015",
+    "imp_type": "unknown",
+    "name": "SINGLE MAX.",
+    "rrt": 1.163,
+    "rt": 5.644,
+    "value_pct": 0.32,
+    "raw_value": "0.32%"
+  },
+  {
+    "experiment_id": "MP-6004/C01/018",
+    "imp_type": "known",
+    "name": "A04",
+    "rrt": 0.558,
+    "rt": 10.809,
+    "value_pct": 0.4,
+    "raw_value": "0.40%"
+  },
+  {
+    "experiment_id": "MP-6004/C01/018",
+    "imp_type": "unknown",
+    "name": "Single max unknown",
+    "rrt": 0.887,
+    "rt": 17.17,
+    "value_pct": 0.63,
+    "raw_value": "0.63%"
+  },
+  {
+    "experiment_id": "MP-6004/C04/022",
+    "imp_type": "known",
+    "name": "C03",
+    "rrt": 0.351,
+    "rt": 3.364,
+    "value_pct": 0.26,
+    "raw_value": "0.26%"
+  },
+  {
+    "experiment_id": "MP-6004/C04/022",
+    "imp_type": "unknown",
+    "name": "unknown",
+    "rrt": 0.917,
+    "rt": 8.783,
+    "value_pct": 0.69,
+    "raw_value": "0.69%"
+  },
+  {
+    "experiment_id": "MP-6004/C04/022",
+    "imp_type": "unknown",
+    "name": "unknown",
+    "rrt": 1.671,
+    "rt": 16.012,
+    "value_pct": 0.39,
+    "raw_value": "0.39%"
+  },
+  {
+    "experiment_id": "MP-6004/C02/017",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 0.141,
+    "rt": 2.885,
+    "value_pct": 0.36,
+    "raw_value": "0.36%"
+  },
+  {
+    "experiment_id": "MP-6004/C02/017",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 0.309,
+    "rt": 6.314,
+    "value_pct": 0.32,
+    "raw_value": "0.32%"
+  },
+  {
+    "experiment_id": "MP-6004/C05/017",
+    "imp_type": "unknown",
+    "name": "Single max unknown",
+    "rrt": 3.146,
+    "rt": 30.142,
+    "value_pct": 0.27,
+    "raw_value": "0.27%"
+  },
+  {
+    "experiment_id": "MP-6004/C05/017",
+    "imp_type": "unknown",
+    "name": "Unknwon",
+    "rrt": 0.806,
+    "rt": 7.716,
+    "value_pct": 0.24,
+    "raw_value": "0.24%"
+  },
+  {
+    "experiment_id": "MP-6004/C05/018",
+    "imp_type": "unknown",
+    "name": "Single max unknown",
+    "rrt": 3.144,
+    "rt": 30.109,
+    "value_pct": 0.29,
+    "raw_value": "0.29%"
+  },
+  {
+    "experiment_id": "MP-6004/C05/018",
+    "imp_type": "unknown",
+    "name": "unknown",
+    "rrt": 0.806,
+    "rt": 7.721,
+    "value_pct": 0.24,
+    "raw_value": "0.24%"
+  },
+  {
+    "experiment_id": "MP-6004/C05/020",
+    "imp_type": "known",
+    "name": "C03",
+    "rrt": 0.337,
+    "rt": 3.321,
+    "value_pct": 0.14,
+    "raw_value": "0.14%"
+  },
+  {
+    "experiment_id": "MP-6004/C05/020",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 0.815,
+    "rt": 8.024,
+    "value_pct": 0.23,
+    "raw_value": "0.23%"
+  },
+  {
+    "experiment_id": "MP-6004/C05/020",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 0.95,
+    "rt": 9.354,
+    "value_pct": 0.23,
+    "raw_value": "0.23%"
+  },
+  {
+    "experiment_id": "MP-6004/C05/021",
+    "imp_type": "unknown",
+    "name": "C03",
+    "rrt": 0.331,
+    "rt": 3.227,
+    "value_pct": 0.22,
+    "raw_value": "0.22%"
+  },
+  {
+    "experiment_id": "MP-6004/C05/021",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 0.813,
+    "rt": 7.937,
+    "value_pct": 0.16,
+    "raw_value": "0.16%"
+  },
+  {
+    "experiment_id": "MP-6004/C05/022",
+    "imp_type": "unknown",
+    "name": "C03",
+    "rrt": 0.33,
+    "rt": 3.211,
+    "value_pct": 0.24,
+    "raw_value": "0.24%"
+  },
+  {
+    "experiment_id": "MP-6004/C05/022",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 0.811,
+    "rt": 7.895,
+    "value_pct": 0.22,
+    "raw_value": "0.22%"
+  },
+  {
+    "experiment_id": "MP-6004/C03/032",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 0.47,
+    "rt": 2.382,
+    "value_pct": 1.3,
+    "raw_value": "1.30%"
+  },
+  {
+    "experiment_id": "MP-6004/C03/032",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 1.136,
+    "rt": 5.76,
+    "value_pct": 0.03,
+    "raw_value": "0.03%"
+  },
+  {
+    "experiment_id": "MP-6004/C03/033",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 0.474,
+    "rt": 2.384,
+    "value_pct": 1.23,
+    "raw_value": "1.23%"
+  },
+  {
+    "experiment_id": "MP-6004/C03/033",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 0.913,
+    "rt": 4.588,
+    "value_pct": 0.01,
+    "raw_value": "0.01%"
+  },
+  {
+    "experiment_id": "MP-6004/C03/034",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 3.53,
+    "rt": 17.788,
+    "value_pct": 1.61,
+    "raw_value": "1.61%"
+  },
+  {
+    "experiment_id": "MP-6004/C03/034",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 0.476,
+    "rt": 2.398,
+    "value_pct": 1.33,
+    "raw_value": "1.33%"
+  },
+  {
+    "experiment_id": "MP-6004/C03/035",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 0.573,
+    "rt": 2.879,
+    "value_pct": 3.55,
+    "raw_value": "3.55%"
+  },
+  {
+    "experiment_id": "MP-6004/C03/035",
+    "imp_type": "unknown",
+    "name": "single max.",
+    "rrt": 0.477,
+    "rt": 2.397,
+    "value_pct": 1.37,
+    "raw_value": "1.37%"
+  },
+  {
+    "experiment_id": "MP-6004/C04/031",
+    "imp_type": "known",
+    "name": "C03",
+    "rrt": 0.35,
+    "rt": 3.362,
+    "value_pct": 0.58,
+    "raw_value": "0.58%"
+  },
+  {
+    "experiment_id": "MP-6004/C04/031",
+    "imp_type": "unknown",
+    "name": "Single max",
+    "rrt": 1.168,
+    "rt": 11.209,
+    "value_pct": 0.3,
+    "raw_value": "0.30%"
+  },
+  {
+    "experiment_id": "MP-6004/C04/032",
+    "imp_type": "known",
+    "name": "C03",
+    "rrt": 0.351,
+    "rt": 3.366,
+    "value_pct": 0.65,
+    "raw_value": "0.65%"
+  },
+  {
+    "experiment_id": "MP-6004/C04/032",
+    "imp_type": "unknown",
+    "name": "single max unknown",
+    "rrt": 1.168,
+    "rt": 11.205,
+    "value_pct": 0.32,
+    "raw_value": "0.32%"
+  },
+  {
+    "experiment_id": "MP-6004/C04/033",
+    "imp_type": "known",
+    "name": "C03",
+    "rrt": 0.35,
+    "rt": 3.535,
+    "value_pct": 0.69,
+    "raw_value": "0.69%"
+  },
+  {
+    "experiment_id": "MP-6004/C04/033",
+    "imp_type": "unknown",
+    "name": "Single max",
+    "rrt": 1.348,
+    "rt": 12.922,
+    "value_pct": 0.28,
+    "raw_value": "0.28%"
+  }
+]
